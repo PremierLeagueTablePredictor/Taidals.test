@@ -1,7 +1,7 @@
 {
   "name": "Wickwild",
   "short_name": "Wickwild",
-  "description": "Open packs and collect 1,000 creatures.",
+  "description": "Battle, earn XP and collect 1,000 creatures.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
